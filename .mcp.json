@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-image-pdf-ocr": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-image-pdf-ocr"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

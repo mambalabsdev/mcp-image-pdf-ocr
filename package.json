@@ -1,0 +1,53 @@
+{
+  "name": "@mambalabsdev/mcp-image-pdf-ocr",
+  "version": "1.0.0",
+  "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
+  "type": "module",
+  "bin": {
+    "mcp-image-pdf-ocr": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ocr",
+    "image-to-text",
+    "pdf",
+    "scanned-pdf",
+    "tesseract",
+    "text-extraction",
+    "apify",
+    "mcp",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/image-pdf-ocr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-image-pdf-ocr"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-image-pdf-ocr"
+}
