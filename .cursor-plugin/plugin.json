@@ -1,7 +1,7 @@
 {
   "name": "mcp-image-pdf-ocr",
   "displayName": "Image and PDF OCR",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
   "author": {
     "name": "Mamba Labs",
