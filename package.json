@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-image-pdf-ocr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
   "type": "module",
   "bin": {
