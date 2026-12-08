@@ -1,0 +1,25 @@
+{
+  "name": "mcp-image-pdf-ocr",
+  "version": "1.0.3",
+  "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
+  "mcpServers": {
+    "mcp-image-pdf-ocr": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-image-pdf-ocr"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
