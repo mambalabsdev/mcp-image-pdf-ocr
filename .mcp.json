@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-image-pdf-ocr"
+        "@mambalabsdev/mcp-image-pdf-ocr@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

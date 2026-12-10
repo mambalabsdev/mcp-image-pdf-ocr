@@ -1,0 +1,50 @@
+{
+  "name": "mamba-image-pdf-ocr",
+  "displayName": "Image and PDF OCR",
+  "version": "1.0.3",
+  "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/image-pdf-ocr",
+  "repository": "https://github.com/mambalabsdev/mcp-image-pdf-ocr",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ocr",
+    "image-to-text",
+    "pdf",
+    "scanned-pdf",
+    "tesseract",
+    "text-extraction",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/image-pdf-ocr",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-image-pdf-ocr/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-image-pdf-ocr": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-image-pdf-ocr@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
