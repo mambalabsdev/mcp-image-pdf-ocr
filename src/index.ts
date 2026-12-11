@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "OCR images and PDFs",
     description:
-      "Read text from images and scanned PDF pages by web address with open source OCR. Returns one row per image or page with the text, word and line counts, and a confidence score. PDF pages that already hold text are read from that text.",
+      "Read text from images and scanned PDF pages by web address with open source OCR. Returns one row per image or page with the text, word and line counts, and a confidence score, and optionally the emails, links, phones, dates, and amounts found on the page. PDF pages that already hold text are read from that text.",
     annotations: {
       title: "OCR images and PDFs",
       readOnlyHint: true,
@@ -225,6 +225,7 @@ server.registerTool(
       page_layout: z.enum(["auto","block","sparse"]).optional().describe("auto (default) finds columns and blocks, which suits letters, articles, and scans. block reads the page as one block of text. sparse finds scattered text, which suits receipts, forms, signs, and screenshots."),
       max_pages_per_file: z.number().optional().describe("Pages to read per PDF, from page 1, up to 100. Default 10. This caps the charge per file."),
       use_pdf_text_layer: z.boolean().optional().describe("yes (default): a PDF page that already holds text is read from that text, charged as page-text, which is cheaper and exact. no: every page is read by OCR and charged as page-ocr."),
+      extract_entities: z.boolean().optional().describe("Also return found_emails, found_urls, found_phones, found_dates, and found_amounts per page, matched by fixed patterns exactly as printed. Default false. No extra charge."),
       max_files: z.number().optional().describe("Files to read in this run, up to 1,000. Default 100."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },

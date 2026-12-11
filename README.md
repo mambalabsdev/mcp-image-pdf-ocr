@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Image and PDF OCR actor on Apify. Images and sc
 
 ## What it does
 
-Takes image or PDF web addresses and returns one row per image or page with the OCR text, word and line counts, and Tesseract's mean confidence. PDF pages with a text layer are read from it.
+Takes image or PDF web addresses and returns one row per image or page with the OCR text, word and line counts, and Tesseract's mean confidence. PDF pages with a text layer are read from it. With `extract_entities` on, each page row also lists the emails, links, phones, dates, and money amounts in its text.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
@@ -82,6 +82,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `page_layout` | string | no | auto (default) finds columns and blocks, which suits letters, articles, and scans. block reads the page as one block of text. sparse finds scattered text, which suits receipts, forms, signs, and screenshots. |
 | `max_pages_per_file` | number | no | Pages to read per PDF, from page 1, up to 100. Default 10. This caps the charge per file. |
 | `use_pdf_text_layer` | boolean | no | yes (default): a PDF page that already holds text is read from that text, charged as page-text, which is cheaper and exact. no: every page is read by OCR and charged as page-ocr. |
+| `extract_entities` | boolean | no | Add `found_emails`, `found_urls`, `found_phones`, `found_dates`, and `found_amounts` to each page row, by fixed patterns. Default false. No extra charge. |
 | `max_files` | number | no | Files to read in this run, up to 1,000. Default 100. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
