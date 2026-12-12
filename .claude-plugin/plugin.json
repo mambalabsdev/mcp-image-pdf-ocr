@@ -1,7 +1,7 @@
 {
   "name": "mamba-image-pdf-ocr",
   "displayName": "Image and PDF OCR",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
   "author": {
     "name": "Mamba Labs",
@@ -40,7 +40,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-image-pdf-ocr@1.0.3"
+        "@mambalabsdev/mcp-image-pdf-ocr@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
